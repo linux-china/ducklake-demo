@@ -163,5 +163,5 @@ refer [Add support for using secrets to manage DuckLake options and credentials]
 * The DuckLake Spec is so Simple, Even a Clanker Can Build One for Dataframes: https://ducklake.select/2026/05/04/ducklake-dataframe/
 * Understanding DuckLake's Sorted Tables: https://thefulldatastack.substack.com/p/understanding-ducklakes-sorted-tables
 * DuckLake in Production - Catalog and Storage: https://thefulldatastack.substack.com/p/ducklake-in-production-catalog-storage
-
-
+* Bringing DuckLake to DataFusion: https://ducklake.select/2026/07/29/bringing-ducklake-to-datafusion/
+* DuckLake in Production - Pipelines and Logic: https://thefulldatastack.substack.com/p/ducklake-in-production-pipelines
