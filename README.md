@@ -76,7 +76,7 @@ SECRET local_s3_secret (
     );
 -- secret for MinIO
 create
-secret ducklake_oss (
+secret ducklake_minio (
        type s3,
        key_id 'minioadmin',
        secret 'minioadmin',
