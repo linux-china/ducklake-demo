@@ -12,5 +12,5 @@ dependencies = [
 dev = [
     "pip>=26.1",
     "pytest>=9.1",
-    "setuptools>=82.0",
+    "setuptools>=83.0",
 ]
