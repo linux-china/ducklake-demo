@@ -65,6 +65,15 @@ ATTACH 'ducklake:postgres:dbname=ducklake host=127.0.0.1 port=55432 user=ducklak
 Secret style:
 
 ```sql
+
+-- secret for local-s3
+CREATE
+SECRET local_s3_secret (
+        TYPE s3,
+        ENDPOINT '127.0.0.1:39000',
+        USE_SSL false,
+        URL_STYLE 'path'
+    );
 -- secret for MinIO
 create
 secret ducklake_oss (
