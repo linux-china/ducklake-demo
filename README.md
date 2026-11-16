@@ -15,6 +15,11 @@ DuckLake architecture:
 
 ![DuckLake Architecture](./ducklake-architecture.png)
 
+# Setup
+
+- [Local S3 JetBrains plugin](https://plugins.jetbrains.com/plugin/35345-local-s3): Local S3 server with Iceberg support
+- [PGX](https://github.com/pgrundev/pgx): Lightweight Postgres for AI agents
+
 # OpenTable Format
 
 ![OpenTable Format](./open-table-format.png)
