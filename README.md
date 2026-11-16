@@ -174,3 +174,9 @@ refer [Add support for using secrets to manage DuckLake options and credentials]
 * DuckLake in Production - Catalog and Storage: https://thefulldatastack.substack.com/p/ducklake-in-production-catalog-storage
 * Bringing DuckLake to DataFusion: https://ducklake.select/2026/07/29/bringing-ducklake-to-datafusion/
 * DuckLake in Production - Pipelines and Logic: https://thefulldatastack.substack.com/p/ducklake-in-production-pipelines
+* Moving 1.24 Billion Rows To DuckLake: https://dean-joseph-murphy.medium.com/moving-1-24-billion-rows-to-ducklake-2d8d59bccd5f
+* Building a Better DuckLake: https://dean-joseph-murphy.medium.com/building-a-better-ducklake-b168cc6560f9
+* Building a Data Lakehouse with DuckDB and DuckLake: https://towardsdatascience.com/building-a-data-lakehouse-with-duckdb-and-ducklake/
+* DuckLake in Production: Maintenance Strategy - https://thefulldatastack.substack.com/p/ducklake-in-production-maintenance
+* Building a data lakehouse with DuckDB and DuckLake: https://levelup.gitconnected.com/building-a-data-lakehouse-with-duckdb-and-ducklake-2f59efe9fd4e
+* DuckLake 1.1 solves the absurd complexity of data lakes at AI scale: https://thenewstack.io/ducklake-sql-lakehouse-metadata/
