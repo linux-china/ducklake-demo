@@ -135,6 +135,7 @@ refer [Add support for using secrets to manage DuckLake options and credentials]
 
 * [Neon](https://neon.com/): Ship faster with Postgres
 * [Tigris](https://tigrisdata.com/): Globally Distributed S3-Compatible Object Storage
+* [Moraine](https://github.com/morainedb/moraine): Run DuckLake entirely in object storage, no server required
 
 # References
 
@@ -185,3 +186,4 @@ refer [Add support for using secrets to manage DuckLake options and credentials]
 * DuckLake in Production: Maintenance Strategy - https://thefulldatastack.substack.com/p/ducklake-in-production-maintenance
 * Building a data lakehouse with DuckDB and DuckLake: https://levelup.gitconnected.com/building-a-data-lakehouse-with-duckdb-and-ducklake-2f59efe9fd4e
 * DuckLake 1.1 solves the absurd complexity of data lakes at AI scale: https://thenewstack.io/ducklake-sql-lakehouse-metadata/
+* Exploring DuckLake 1.1: https://thefulldatastack.substack.com/p/exploring-ducklake-1-1
