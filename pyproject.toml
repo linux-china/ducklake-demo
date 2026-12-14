@@ -10,7 +10,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "pip>=26.1",
-    "pytest>=9.1",
-    "setuptools>=83.0",
+    "pip>=26.3",
+    "pytest>=9.2",
+    "setuptools>=84.2",
 ]
